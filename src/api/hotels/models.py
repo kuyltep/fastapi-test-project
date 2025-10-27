@@ -8,5 +8,5 @@ class Hotels(Base):
   name = Column(String(255), nullable=False)
   location = Column(String(255), nullable=False)
   services = Column(JSON, nullable=True)
-  room_quantity = Column(Integer, nullable=False)
+  rooms_quantity = Column(Integer, nullable=False)
   image_id = Column(Integer, nullable=True)
