@@ -11,6 +11,7 @@ from src.database import Base, DATABASE_URL
 from src.api.hotels.models import Hotels
 from src.api.users.models import Users
 from src.api.rooms.models import Rooms
+from src.api.bookings.models import Bookings
 
 sys.path.insert(0, dirname(dirname(dirname(abspath(__file__)))))
 
