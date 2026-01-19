@@ -1,5 +1,5 @@
 from sqlalchemy import Column, Integer, String, Date, ForeignKey, Computed
-from src.database import Base
+from src.app.database import Base
 
 class Bookings(Base):
   
