@@ -1,5 +1,5 @@
 from sqlalchemy import Column, String, Integer, JSON
-from src.database import Base
+from src.app.database import Base
 class Hotels(Base):
   
   __tablename__ = "hotels"
